@@ -13486,6 +13486,7 @@ import allProducts from "@/assets/vcvc.jpg";
 import allProductsMobile from "@/assets/vcvc.jpg";
 import mens from "@/assets/mens.jpeg";
 import natural from "@/assets/natural.jpeg";
+import HomeBlogSection from "@/components/BlogHome";
 import nutritional from "@/assets/nutritional.jpeg";
 import organicherbs from "@/assets/trdfx.jpeg";
 import weight from "@/assets/weight.jpeg";
@@ -14239,6 +14240,8 @@ const Index = () => {
           ))}
         </div>
       </section> */}
+
+      <HomeBlogSection/>
 
       {/* Testimonials */}
       <section className="w-full py-12 md:py-16">
