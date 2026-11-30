@@ -60,7 +60,7 @@
 //       setError(null);
       
 //       // Note: Health endpoint is at /api/health, not /api/v1/health
-//       const baseUrl = import.meta.env.VITE_API_BASE_URL?.replace('/v1', '') || 'https://bloom-backend-zzcv.onrender.com/api';
+//       const baseUrl = import.meta.env.VITE_API_BASE_URL?.replace('/v1', '') || 'https://bloom-backend-2.onrender.com/api';
 //       const response = await fetch(`${baseUrl}/health`, {
 //         method: 'GET',
 //         headers: {
@@ -536,7 +536,7 @@ interface NormalizedHealth {
 /* Config                                                             */
 /* ------------------------------------------------------------------ */
 
-const DEFAULT_API_BASE = 'https://bloom-backend-zzcv.onrender.com/api';
+const DEFAULT_API_BASE = 'https://bloom-backend-2.onrender.com/api';
 const REQUEST_TIMEOUT_MS = 20000; // Render free instances can take a while to wake up
 const AUTO_REFRESH_MS = 60000;
 
