@@ -68,8 +68,8 @@ const PrivacyPolicy = () => (
           <h2 className="mb-3 text-2xl font-heading font-semibold">Contact us</h2>
           <p className="leading-7 text-muted-foreground">
             For privacy questions or requests, email{" "}
-            <a className="font-medium text-primary hover:underline" href="mailto:purebloomhavenke@gmail.com">
-              purebloomhavenke@gmail.com
+            <a className="font-medium text-primary hover:underline" href="mailto:info@organicbloom.co.ke">
+              info@organicbloom.co.ke
             </a>{" "}
             or call{" "}
             <a className="font-medium text-primary hover:underline" href="tel:+254704086080">
