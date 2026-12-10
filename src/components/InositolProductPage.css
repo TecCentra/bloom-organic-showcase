@@ -2309,3 +2309,31 @@
     font-size: 0.9375rem;
   }
 }
+/* ==========================================================================
+   performance
+   ========================================================================== */
+
+/* Skip rendering off-screen sections until the user scrolls near them */
+.ipdp-why,
+.ipdp-transform,
+.ipdp-progress,
+.ipdp-reviews-grid,
+.ipdp-root,
+.ipdp-support,
+.ipdp-compare,
+.ipdp-ingredients,
+.ipdp-final,
+.ipdp-reviews {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 700px;
+}
+
+/* Keep the tickers on the GPU */
+.ipdp-ticker-track {
+  will-change: transform;
+}
+
+/* Smoother horizontal swiping in the gallery */
+.ipdp-gallery-track {
+  overscroll-behavior-x: contain;
+}

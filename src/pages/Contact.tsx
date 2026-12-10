@@ -71,7 +71,7 @@ const Contact = () => {
     {
       icon: Mail,
       title: "Email Us",
-      content: "purebloomhavenke@gmail.com",
+      content: "info@organicbloom.co.ke",
     },
   ];
 
